@@ -1,0 +1,1 @@
+ALTER TABLE `trainingResults` ADD `performanceScore` int;

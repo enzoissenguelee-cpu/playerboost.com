@@ -1,0 +1,1 @@
+ALTER TABLE `playerProfiles` MODIFY COLUMN `achievementHistory` text;

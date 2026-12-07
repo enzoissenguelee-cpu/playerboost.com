@@ -1,0 +1,1 @@
+ALTER TABLE `trainingExercises` ADD `videoUrl` varchar(500);

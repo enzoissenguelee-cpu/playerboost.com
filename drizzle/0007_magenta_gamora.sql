@@ -1,0 +1,1 @@
+ALTER TABLE `socialGroups` ADD `avatar` varchar(3) DEFAULT 'GR' NOT NULL;

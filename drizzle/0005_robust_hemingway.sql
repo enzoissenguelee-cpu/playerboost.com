@@ -1,0 +1,1 @@
+ALTER TABLE `socialMessages` ADD `readAt` timestamp;
